@@ -33,7 +33,7 @@
         },
         {
             "name": "rhtpa-operator.v3.2.0",
-            "replaces": "rhtpa-operator.v3.1.1"
+            "replaces": "rhtpa-operator.v3.1.2"
         }
     ]
 }
