@@ -21,7 +21,7 @@
     "schema": "olm.bundle",
     "name": "rhtpa-operator.v3.2.0",
     "package": "rhtpa-operator",
-    "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:7a855c44edcb9cde541f02010fb0c1000937d27e0b6e024ae23d0f6fbe93f9e7",
+    "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:28a6ddc7cbc461188b27029f36a47e8ca779ee0676a142fb8f1c176132ff084f",
     "properties": [
         {
             "type": "olm.gvk",
@@ -119,23 +119,23 @@
     "relatedImages": [
         {
             "name": "",
-            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:7a855c44edcb9cde541f02010fb0c1000937d27e0b6e024ae23d0f6fbe93f9e7"
+            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:28a6ddc7cbc461188b27029f36a47e8ca779ee0676a142fb8f1c176132ff084f"
         },
         {
             "name": "",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:81b8c17636e5f45f247828a9f3076cf52dff8ab05cb9ade964e7a66284045b13"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:5fc253888693883fae3b8c6a0ac5d8218b8173625059e5d3f664f0c70426ecc5"
         },
         {
             "name": "manager",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:81b8c17636e5f45f247828a9f3076cf52dff8ab05cb9ade964e7a66284045b13"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:5fc253888693883fae3b8c6a0ac5d8218b8173625059e5d3f664f0c70426ecc5"
         },
         {
             "name": "rds_auth_token",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:81b8c17636e5f45f247828a9f3076cf52dff8ab05cb9ade964e7a66284045b13"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:5fc253888693883fae3b8c6a0ac5d8218b8173625059e5d3f664f0c70426ecc5"
         },
         {
             "name": "tls_configurator",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:81b8c17636e5f45f247828a9f3076cf52dff8ab05cb9ade964e7a66284045b13"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:5fc253888693883fae3b8c6a0ac5d8218b8173625059e5d3f664f0c70426ecc5"
         }
     ]
 }
