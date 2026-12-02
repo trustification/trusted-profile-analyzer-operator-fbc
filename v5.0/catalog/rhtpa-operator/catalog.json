@@ -123,19 +123,19 @@
         },
         {
             "name": "",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:3452ebb02ecc2e3c77baf18ffe7ace3fa44ab139ab029ea0b41663d2e869447f"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:898bcd8adbada41668a06dc905caa5ceefa764bc98949a6b0bcb6c57bdbc10f4"
         },
         {
             "name": "manager",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:3452ebb02ecc2e3c77baf18ffe7ace3fa44ab139ab029ea0b41663d2e869447f"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:898bcd8adbada41668a06dc905caa5ceefa764bc98949a6b0bcb6c57bdbc10f4"
         },
         {
             "name": "rds_auth_token",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:3452ebb02ecc2e3c77baf18ffe7ace3fa44ab139ab029ea0b41663d2e869447f"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:898bcd8adbada41668a06dc905caa5ceefa764bc98949a6b0bcb6c57bdbc10f4"
         },
         {
             "name": "tls_configurator",
-            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:3452ebb02ecc2e3c77baf18ffe7ace3fa44ab139ab029ea0b41663d2e869447f"
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:898bcd8adbada41668a06dc905caa5ceefa764bc98949a6b0bcb6c57bdbc10f4"
         }
     ]
 }
