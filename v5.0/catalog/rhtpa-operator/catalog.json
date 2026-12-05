@@ -21,7 +21,7 @@
     "schema": "olm.bundle",
     "name": "rhtpa-operator.v3.2.0",
     "package": "rhtpa-operator",
-    "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:eb74f4952fc45215ddcdb5a2828b83a68a83e7931bda3dd51d21651fa46e68a0",
+    "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:495b506cbc2fd8f22a3cbfdb4a98d54e5966fbecfe072dcd686413422954d964",
     "properties": [
         {
             "type": "olm.gvk",
@@ -119,7 +119,7 @@
     "relatedImages": [
         {
             "name": "",
-            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:eb74f4952fc45215ddcdb5a2828b83a68a83e7931bda3dd51d21651fa46e68a0"
+            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:495b506cbc2fd8f22a3cbfdb4a98d54e5966fbecfe072dcd686413422954d964"
         },
         {
             "name": "",
