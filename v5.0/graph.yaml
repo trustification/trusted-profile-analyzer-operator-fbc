@@ -5,7 +5,7 @@ entries:
   package: rhtpa-operator
   entries:
   - name: rhtpa-operator.v3.2.0
-- image: registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:eb74f4952fc45215ddcdb5a2828b83a68a83e7931bda3dd51d21651fa46e68a0
+- image: registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:e47457a098df45d19e2fadd74233e2dc420d188a25e7bd38128fce980cd110f1
   name: rhtpa-operator.v3.2.0
   schema: olm.bundle
 - defaultChannel: stable-v3
