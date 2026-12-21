@@ -88,7 +88,7 @@ entries:
 - image: registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:7a60230612fa122a4c7890a1a1f3ca0c358dc35c72b9b71a2696afc91627ebb6
   name: rhtpa-operator.v3.1.3
   schema: olm.bundle
-- image: registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:9f8f18b8ddde79bcfeae98a06b27577372e31548594372b0e4ece415a5ae16a3
+- image: registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:5a5aeb22f508c6718b4f8e506ee2b362aeb2845b62feb89e3af9d6180b6a227d
   name: rhtpa-operator.v3.2.0
   schema: olm.bundle
 - defaultChannel: stable-v3
